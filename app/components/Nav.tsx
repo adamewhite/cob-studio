@@ -66,20 +66,20 @@ export function Nav() {
             }}
           >
             <Image
-              src='/images/logo-with-text.svg'
+              src='/images/horizontal_logo_with_text.svg'
               alt='Congress of Beauty'
-              width={608}
-              height={766}
+              width={953}
+              height={390}
               loading='eager'
               unoptimized
-              className='h-24 w-auto transition-opacity duration-150 group-hover:opacity-0 sm:h-[7.2rem]'
+              className='h-[3.63rem] w-auto transition-opacity duration-150 group-hover:opacity-0 sm:h-[4.235rem]'
             />
             <Image
-              src='/images/logo-with-text-inverted-green.svg'
+              src='/images/horizontal_logo_with_text-green.svg'
               alt=''
               aria-hidden
-              width={608}
-              height={766}
+              width={953}
+              height={390}
               loading='eager'
               unoptimized
               className='absolute inset-0 h-full w-full opacity-0 transition-opacity duration-150 group-hover:opacity-100'

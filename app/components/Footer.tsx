@@ -13,19 +13,19 @@ export function Footer() {
             className='group relative inline-block'
           >
             <Image
-              src='/images/logo-with-text.svg'
+              src='/images/horizontal_logo_with_text.svg'
               alt='Congress of Beauty'
-              width={608}
-              height={766}
+              width={953}
+              height={390}
               unoptimized
-              className='h-[7.2rem] w-auto transition-opacity duration-150 group-hover:opacity-0'
+              className='h-[3.63rem] w-auto transition-opacity duration-150 group-hover:opacity-0'
             />
             <Image
-              src='/images/logo-with-text-inverted-green.svg'
+              src='/images/horizontal_logo_with_text-green.svg'
               alt=''
               aria-hidden
-              width={608}
-              height={766}
+              width={953}
+              height={390}
               unoptimized
               className='absolute inset-0 h-full w-full opacity-0 transition-opacity duration-150 group-hover:opacity-100'
             />
