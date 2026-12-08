@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import { categories, seriesList } from "../lib/artwork";
+import { CategoryLabel } from "./HandLettering";
 
 export function ArtworkMenu() {
   const [open, setOpen] = useState(false);
@@ -85,9 +86,9 @@ export function ArtworkMenu() {
               key={c.slug}
               href={`/artwork/${c.slug}`}
               onClick={() => setOpen(false)}
-              className="rounded px-3 py-2 hover:bg-ink/5"
+              className="flex items-center rounded px-3 py-2 hover:bg-ink/5"
             >
-              {c.title}
+              <CategoryLabel slug={c.slug} title={c.title} className="h-4 w-auto" />
             </Link>
           ))}
           {seriesList.length > 0 && (

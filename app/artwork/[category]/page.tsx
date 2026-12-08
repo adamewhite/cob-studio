@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AccentStripe } from "../../components/AccentStripe";
 import { ArtworkCard } from "../../components/ArtworkCard";
+import { CategoryLabel } from "../../components/HandLettering";
 import { Category, categories, getArtworksByCategory } from "../../lib/artwork";
 import { withLiveSold } from "../../lib/sold";
 
@@ -41,7 +42,13 @@ export default async function CategoryPage({
     <div className="mx-auto max-w-7xl px-6 pb-16 pt-10 sm:pt-28">
       <div className="mb-12">
         <div>
-          <h1 className="text-3xl font-medium tracking-tight">{c.title}</h1>
+          <h1>
+            <CategoryLabel
+              slug={c.slug}
+              title={c.title}
+              className="h-11 w-auto sm:h-14"
+            />
+          </h1>
           <p className="mt-3 max-w-xl text-ink/60">{c.blurb}</p>
           <div className="mt-6 flex flex-wrap gap-2 text-sm">
             <Link

@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { ArtworkMenu } from './ArtworkMenu';
+import { CategoryLabel } from './HandLettering';
 import { CartTrigger } from './CartTrigger';
 import { categories, seriesList } from '../lib/artwork';
 
@@ -159,9 +160,13 @@ export function Nav() {
                     key={c.slug}
                     href={`/artwork/${c.slug}`}
                     onClick={() => setMobileOpen(false)}
-                    className='py-2 text-base text-ink/70 hover:text-ink'
+                    className='flex items-center py-2 text-base text-ink/70 hover:text-ink'
                   >
-                    {c.title}
+                    <CategoryLabel
+                      slug={c.slug}
+                      title={c.title}
+                      className='h-4 w-auto'
+                    />
                   </Link>
                 ))}
                 {seriesList.length > 0 && (

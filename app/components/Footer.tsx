@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { CategoryLabel, HandLettering } from './HandLettering';
 import { NewsletterForm } from './NewsletterForm';
 
 export function Footer() {
@@ -38,24 +39,24 @@ export function Footer() {
             <li>
               <Link
                 href='/artwork/paintings'
-                className='hover:text-ink'
+                className='inline-flex opacity-60 hover:opacity-100'
               >
-                Paintings
+                <CategoryLabel slug='paintings' title='Paintings' />
               </Link>
             </li>
             <li>
               <Link
                 href='/artwork/drawings'
-                className='hover:text-ink'
+                className='inline-flex opacity-60 hover:opacity-100'
               >
-                Drawings
+                <CategoryLabel slug='drawings' title='Drawings' />
               </Link>
             </li>
           </ul>
         </div>
 
         <div>
-          <div className='text-base font-medium'>Studio</div>
+          <HandLettering word='studio' className='h-5 w-auto' />
           <ul className='mt-3 space-y-2 text-base text-ink/60'>
             <li>
               <Link

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { AccentStripe } from "../../../components/AccentStripe";
 import { AddToCartButton } from "../../../components/AddToCartButton";
 import { Carousel } from "../../../components/Carousel";
+import { CategoryLabel } from "../../../components/HandLettering";
 import { ShareButton } from "../../../components/ShareButton";
 import {
   artworks,
@@ -75,8 +76,11 @@ export default async function ArtworkDetail({
             {s.title}
           </Link>
         ) : (
-          <Link href={`/artwork/${c.slug}`} className="hover:text-ink">
-            {c.title}
+          <Link
+            href={`/artwork/${c.slug}`}
+            className="inline-flex align-middle opacity-60 hover:opacity-100"
+          >
+            <CategoryLabel slug={c.slug} title={c.title} className="h-3.5 w-auto" />
           </Link>
         )}
       </nav>

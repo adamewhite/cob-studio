@@ -71,7 +71,8 @@ export default async function Home() {
 
       <Feature
         eyebrow="One of one, framed and ready to hang"
-        title="Botanical Paintings"
+        title="Paintings"
+        lettering="paintings"
         body={botanical?.blurb ?? ""}
         href="/artwork/series/botanical"
         pieces={featured("paintings")}
@@ -111,6 +112,7 @@ export default async function Home() {
         flip
         eyebrow="Graphite on paper"
         title="Drawings"
+        lettering="drawings"
         body={`Original graphite drawings on paper${
           drawingSize ? `, each ${drawingSize}` : ""
         }.`}

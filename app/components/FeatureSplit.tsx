@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { formatPrice, getThumbnail, type Artwork } from '../lib/artwork';
 import { FadeImage } from './FadeImage';
+import { HandLettering, type HandWord } from './HandLettering';
 
 // Sections styled after whatsupton.com, shared by the home page and /test.
 
@@ -56,6 +57,7 @@ export function Feature({
   pieces,
   large,
   flip = false,
+  lettering,
 }: {
   eyebrow: string;
   title: string;
@@ -64,6 +66,8 @@ export function Feature({
   pieces: Artwork[];
   large: { src: string; alt: string };
   flip?: boolean;
+  // Shows this hand-lettered word in place of the title text.
+  lettering?: HandWord;
 }) {
   return (
     <section className='px-6 py-16 sm:px-8 sm:py-24'>
@@ -73,7 +77,11 @@ export function Feature({
             {eyebrow}
           </h3>
           <h2 className='mt-3 font-display text-[36px] leading-[45px] tracking-[0.6px] text-[#1a1a1a]'>
-            {title}
+            {lettering ? (
+              <HandLettering word={lettering} className='h-10 w-auto' />
+            ) : (
+              title
+            )}
           </h2>
           <p className='mt-4 max-w-xl text-sm leading-[21px] tracking-[0.6px] text-[#1a1a1a]/75'>
             {body}
